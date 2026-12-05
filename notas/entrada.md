@@ -1,3 +1,3 @@
 # Entrada
 
-Changes, chances.
+Changes, chances, and changes.
