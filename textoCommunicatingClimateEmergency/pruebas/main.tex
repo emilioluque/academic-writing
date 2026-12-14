@@ -1,0 +1,95 @@
+% main.tex -- compile with:  xelatex main   (or lualatex main), run 2-3 times
+%   (table of contents and the odd/even placement of marginal notes need extra runs)
+\documentclass[a4paper, twoside, fontsize=11pt, open=any,
+  numbers=noenddot, chapterprefix=false]{scrbook}
+\usepackage[english]{babel}
+\usepackage{courseunit}
+\usepackage{lipsum} % demo text only
+
+\begin{document}
+
+% ------------------------------------------------------------------ cover
+\makecover{Author One, Author Two, Author Three}
+  {00000}{Module Title in Two Words}{Reading Sample}
+  {Course Unit 1}{Title of the First Course Unit}
+  {Faculty of}{Economics and\\Business}
+  {} % e.g. {logo-institution.pdf}
+
+% ------------------------------------------------------------------ copyright page
+\thispagestyle{empty}
+\null\vfill
+{\fontsize{8}{16}\selectfont\noindent
+This work is protected by copyright. All rights, in particular those of reproduction,
+distribution and translation, remain with the publisher.\par}
+\cleardoublepage
+
+% ------------------------------------------------------------------ contents
+\markboth{Introduction}{Introduction}
+\tocunit{Course Unit 1: Title of the First Course Unit}
+\contentspage
+\clearpage
+
+% ------------------------------------------------------------------ text
+\chapter{Introduction}
+
+\keyword{Imagine a morning without energy}
+Picture a working day in which none of the usual services can be relied on: no light in
+the kitchen, no warm water, no train to work, no screen to read from at the office. The
+thought experiment is useful because it makes visible what normally stays invisible,
+namely how deeply ordinary routines depend on inputs that are bought, transported and
+priced long before anyone notices them. \lipsum[1][1-4]
+
+\keyword{A second marginal key word over three lines}
+\lipsum[2]
+
+\marginicon Nulla malesuada porttitor diam. \lipsum[3][2-9]
+
+\begin{cubox}
+Two guiding questions structure the remainder of this introduction:
+\begin{itemize}
+  \item Why is the first question central to everything that follows?
+  \item How does the second question change the way the first one is read, and what
+        follows from that for the rest of the unit?
+\end{itemize}
+\end{cubox}
+
+\lipsum[4]
+
+\section{The First Section}
+
+\keyword{Short note}
+\lipsum[5]
+
+\keyword{Consumption good and production factor}
+\lipsum[6]
+
+\begin{figure}[htb]
+  \centering
+  \begin{tikzpicture}
+    \draw[gray!50] (0,0) rectangle (14,6);
+    \node at (7,3) {\color{gray}figure area};
+  \end{tikzpicture}
+  \figcaption{Global primary energy consumption by source.}
+    {Further description of the data in regular weight. Data source: Name of the
+     source (2025).}
+\end{figure}
+
+\keyword{From oil to the energy transition}
+\lipsum[7-8]
+
+\begin{cubox}
+Three broad observations emerge from this sketch.
+
+First, the first observation is stated in one or two sentences, set single-spaced and
+ragged right inside the box.
+
+Second, the second observation follows after a blank line.
+
+Third, the third observation closes the box.
+\end{cubox}
+
+\subsection{A Subsection}
+\keyword{The Pigouvian tax}
+\lipsum[9-11]
+
+\end{document}

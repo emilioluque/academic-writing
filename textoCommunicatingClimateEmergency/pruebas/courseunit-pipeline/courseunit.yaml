@@ -1,0 +1,32 @@
+# courseunit.yaml -- pandoc defaults file for the course-unit layout
+# Use:  pandoc chapter.md -d courseunit.yaml -o chapter.tex    (then latexmk)
+#   or: pandoc chapter.md -d courseunit.yaml -o chapter.pdf    (one step)
+from: markdown
+to: latex
+standalone: true
+pdf-engine: xelatex
+top-level-division: chapter   # "#" = chapter, "##" = section, "###" = subsection
+number-sections: true
+filters:
+  - courseunit.lua
+  - citeproc
+metadata:
+  csl: apa.csl
+  link-citations: true
+variables:
+  documentclass: scrbook
+  classoption:
+    - a4paper
+    - twoside
+    - fontsize=11pt
+    - open=any
+    - numbers=noenddot
+    - chapterprefix=false
+  # Do NOT set "lang" here or in the Markdown header: pandoc would then load babel
+  # with its bidi option under XeLaTeX, which stops the margin key words from wrapping.
+  # Set the language through babel directly (e.g. [spanish,es-noshorthands] or [ngerman]).
+  header-includes:
+    - \usepackage[british]{babel}
+    - \usepackage{courseunit}   # print-shop PDF in CMYK: \usepackage[cmyk]{courseunit}
+    # - \hyphenation{sus-tain-abil-i-ty}   # words TeX cannot break; remove the # to use
+    - \AddToHook{env/CSLReferences/begin}{\setstretch{1.1}}

@@ -1,0 +1,234 @@
+% courseunit.sty -- layout modelled on the FernUniversität "Kurseinheit" study letters
+% Compile with LuaLaTeX (or XeLaTeX): fontspec is needed for the Frutiger-style face.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{courseunit}[2026/12/15 Study-letter layout]
+% Option "cmyk": PDF for the print shop, all colours in CMYK
+% (UNED green as its official CMYK 93/38/72/39). Default: RGB for screen.
+\newif\ifcu@cmyk
+\DeclareOption{cmyk}{\cu@cmyktrue}
+\ProcessOptions\relax
+
+% ---------------------------------------------------------------- page geometry
+% Measured on the sample: A4, text block 160 mm wide, outer margin 30 mm,
+% inner margin 20 mm, running head at ~15 mm, text from ~26 mm, foot ~18 mm.
+\RequirePackage[a4paper,
+  inner=20mm, outer=30mm,
+  top=26mm, bottom=18mm,
+  headheight=14pt, headsep=8mm,
+  marginparwidth=20mm, marginparsep=5mm]{geometry}
+
+% ---------------------------------------------------------------- fonts
+% Body: Frutiger 45 Light, 11 pt; bold: Frutiger 65 Bold.
+% Cascade: licensed Frutiger -> Segoe UI (Windows; a Frutiger derivative)
+%          -> Source Sans 3 (TeX Live: package "sourcesans") -> Fira Sans.
+\RequirePackage{fontspec}
+\IfFontExistsTF{Frutiger LT Com 45 Light}{%
+  \setmainfont{Frutiger LT Com}[
+    UprightFont    = * 45 Light,
+    ItalicFont     = * 46 Light Italic,
+    BoldFont       = * 65 Bold,
+    BoldItalicFont = * 66 Bold Italic]
+}{\IfFontExistsTF{Segoe UI Semilight}{%
+  \setmainfont{Segoe UI}[
+    UprightFont    = * Semilight,
+    ItalicFont     = * Semilight Italic,
+    BoldFont       = * Bold,
+    BoldItalicFont = * Bold Italic]
+}{\IfFontExistsTF{SourceSans3-Light.otf}{%
+  \setmainfont{SourceSans3}[
+    Extension      = .otf,
+    UprightFont    = *-Light,
+    ItalicFont     = *-LightIt,
+    BoldFont       = *-Bold,
+    BoldItalicFont = *-BoldIt,
+    Scale          = 1.04]
+}{%
+  \setmainfont{Fira Sans}[
+    UprightFont    = * Light,
+    ItalicFont     = * Light Italic,
+    BoldFont       = * SemiBold,
+    BoldItalicFont = * SemiBold Italic,
+    Scale          = 0.95]
+}}}
+
+% ---------------------------------------------------------------- colours
+\RequirePackage{xcolor}
+\ifcu@cmyk\selectcolormodel{cmyk}\fi
+% UNED green: Pantone 343 C = RGB 0/83/62 = CMYK 93/38/72/39.
+% Both values are stored; the PDF uses RGB unless the package is loaded
+% with the cmyk option (\usepackage[cmyk]{courseunit}).
+% (Each colour is defined in both models so that CMYK output uses the
+% official CMYK values, not a conversion from RGB.)
+\definecolor{cuUNED}{RGB/cmyk}{0,83,62/.93,.38,.72,.39}
+\definecolor{cuGreen}{RGB/cmyk}{0,83,62/.93,.38,.72,.39}       % frames, bars
+\definecolor{cuCover}{RGB/cmyk}{0,83,62/.93,.38,.72,.39}       % faculty block
+\definecolor{cuCoverBg}{RGB/cmyk}{230,238,236/.093,.038,.072,.039} % 10 % tint
+\definecolor{cuBoxBg}{gray}{0.95}      % box fill (neutral grey, as in the model)
+
+% ---------------------------------------------------------------- spacing
+% Body leading ~16.3 pt on 11 pt type (Word "multiple 1.2" look);
+% paragraphs separated by space, no indent, fully justified.
+\RequirePackage{setspace}
+\setstretch{1.24}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{11pt plus 2pt minus 1pt}
+\RequirePackage{ragged2e}
+\RequirePackage{microtype}
+\emergencystretch=1em
+\raggedbottom % Word-style: no vertical stretching to fill pages
+
+% ---------------------------------------------------------------- headings
+% No "Chapter" label, number set flush left with the title hanging at 20 mm.
+\setkomafont{disposition}{\normalfont\bfseries}
+\RedeclareSectionCommand[
+  beforeskip=0pt, afterskip=12pt,
+  font=\fontsize{15}{18}\selectfont\bfseries]{chapter}
+\RedeclareSectionCommand[
+  beforeskip=-18pt, afterskip=10pt,
+  font=\fontsize{13}{16}\selectfont\bfseries]{section}
+\RedeclareSectionCommand[
+  beforeskip=-18pt, afterskip=10pt,
+  font=\fontsize{13}{16}\selectfont\bfseries]{subsection}
+\renewcommand*{\chapterformat}{\makebox[20mm][l]{\thechapter\autodot}}
+\renewcommand*{\sectionformat}{\makebox[20mm][l]{\thesection\autodot}}
+\renewcommand*{\subsectionformat}{\makebox[20mm][l]{\thesubsection\autodot}}
+\renewcommand*{\raggedchapter}{\raggedright}
+\renewcommand*{\raggedsection}{\raggedright}
+\renewcommand*{\chapterpagestyle}{scrheadings}  % full header on chapter pages too
+
+% ---------------------------------------------------------------- running heads
+% Even page: number left, chapter title right; odd page: title left, number right.
+\RequirePackage[headsepline=0.5pt]{scrlayer-scrpage}
+\clearpairofpagestyles
+\automark[chapter]{chapter}
+\renewcommand*{\chaptermarkformat}{}          % title only, no number
+\ohead{\pagemark}
+\ihead{\headmark}
+\setkomafont{pageheadfoot}{\normalfont\fontsize{10}{12}\selectfont}
+\setkomafont{pagenumber}{}
+\pagestyle{scrheadings}
+
+% ---------------------------------------------------------------- table of contents
+% Unit headings in bold without page numbers; every entry light, with dot leaders.
+\RedeclareSectionCommand[tocentryformat=\normalfont, tocpagenumberformat=\normalfont,
+  toclinefill=\TOCLineLeaderFill, tocbeforeskip=4pt,
+  tocindent=0pt, tocnumwidth=12.7mm]{chapter}
+\RedeclareSectionCommand[tocindent=6.7mm, tocnumwidth=8.3mm, tocbeforeskip=4pt]{section}
+\RedeclareSectionCommand[tocindent=12.7mm, tocnumwidth=18.8mm, tocbeforeskip=4pt]{subsection}
+\setcounter{tocdepth}{2}
+\newcommand{\tocunit}[1]{% writes a bold, unnumbered "Course Unit" line into the TOC
+  \addtocontents{toc}{\protect\cuTOCunit{#1}}}
+\newcommand{\cuTOCunit}[1]{\par\addvspace{24pt}\noindent\textbf{#1}\par\addvspace{8pt}}
+\makeatletter
+\renewcommand*{\@dotsep}{1.2}             % dense Word-style dot leaders
+\newcommand{\contentspage}{\@starttoc{toc}} % TOC with no "Contents" title, as in the sample
+\makeatother
+
+% ---------------------------------------------------------------- marginal key-word notes
+% Bold 10/12 pt key words between two green bars, set in the outer margin and
+% hanging ~30 mm into the text block; the paragraph wraps around them.
+% Usage: \keyword{Text}  (immediately before a paragraph; use \\ to force breaks)
+%        \keyword[n]{Text} forces n narrowed lines if the automatic count is off.
+\RequirePackage{wrapfig}
+\RequirePackage[most]{tcolorbox}
+\setlength{\columnsep}{10.5mm}     % gap between note and wrapped text
+\newlength{\cuNoteWidth}  \setlength{\cuNoteWidth}{39mm}
+\newlength{\cuNoteHang}   \setlength{\cuNoteHang}{19.5mm} % part lying in the margin
+\newsavebox{\cuNoteSave}
+\newlength{\cuNoteH}
+\newcommand{\cuNoteBar}[1]{\textcolor{cuGreen}{\rule[-\dp\cuNoteSave]{#1}{\cuNoteH}}}
+\newcommand{\cuNoteBox}[1]{%
+  \sbox{\cuNoteSave}{\parbox[t]{\dimexpr\cuNoteWidth-10.5pt}{%
+    \setstretch{1}\fontsize{10}{12}\selectfont\bfseries\RaggedRight #1\par}}%
+  \setlength{\cuNoteH}{\dimexpr\ht\cuNoteSave+\dp\cuNoteSave+1pt}%
+  \makebox[\cuNoteWidth][l]{\cuNoteBar{2pt}\hspace{3pt}%
+    \raisebox{0pt}[\ht\cuNoteSave][\dp\cuNoteSave]{\usebox{\cuNoteSave}}\hfill\cuNoteBar{2.5pt}}}
+% The outer side is found with changepage's label-based test (correct after the
+% second run), because wrapfig's own "o" option misjudges paragraphs that cross
+% or start right after a page break.
+\RequirePackage[strict]{changepage}
+\newcommand{\keyword}[2][]{%
+  \checkoddpage
+  \ifoddpage\def\cuSide{r}\else\def\cuSide{l}\fi
+  \begin{wrapfigure}[#1]{\cuSide}[\cuNoteHang]{\cuNoteWidth}%
+    \vspace*{-\intextsep}\vspace*{2pt}%
+    \cuNoteBox{#2}%
+    \vspace*{-\intextsep}%
+  \end{wrapfigure}}
+
+% ---------------------------------------------------------------- margin icon
+% Document pictogram in the outer margin (e.g. "overview" / "reading" cues).
+\RequirePackage{tikz}
+\newcommand{\cuDocIcon}{%
+  \begin{tikzpicture}[x=1mm,y=1mm,line width=0.6pt]
+    \draw (0,0) -- (0,13) -- (7,13) -- (10,10) -- (10,0) -- cycle;
+    \draw (7,13) -- (7,10) -- (10,10);
+    \foreach \y in {2,3.5,...,8.5} \draw[line width=0.8pt] (2,\y) -- (8,\y);
+  \end{tikzpicture}}
+\newcommand{\marginicon}[1][\cuDocIcon]{%
+  \leavevmode\marginpar{\vspace*{2pt}\ifodd\value{page}\raggedright\else\raggedleft\fi #1}}
+
+% ---------------------------------------------------------------- boxes
+% Grey box with a 2 pt green frame, single-spaced, ragged right.
+\newtcolorbox{cubox}{enhanced, sharp corners,
+  colback=cuBoxBg, colframe=cuGreen, boxrule=2pt,
+  left=5pt, right=5pt, top=3pt, bottom=4pt,
+  before skip=14pt, after skip=14pt,
+  fontupper=\setstretch{1}\RaggedRight,
+  before upper={\setlength{\parskip}{12pt}}}
+
+% ---------------------------------------------------------------- lists
+\RequirePackage{enumitem}
+\setlist[itemize]{label=-, leftmargin=7mm, labelsep=5mm, itemsep=0pt, topsep=0pt}
+
+% ---------------------------------------------------------------- figures and captions
+% 9 pt captions below the figure: bold label and bold title sentence, then plain text.
+\RequirePackage{graphicx}
+\counterwithout{figure}{chapter}  % "Figure 1", "Figure 2", ... throughout
+\counterwithout{table}{chapter}
+\RequirePackage[format=plain, indention=0pt,
+  font={footnotesize,singlespacing}, labelfont=bf, labelsep=colon,
+  justification=justified, singlelinecheck=false, skip=8pt]{caption}
+\newcommand{\figcaption}[2]{\caption[#1]{\textbf{#1} #2}}
+
+% ---------------------------------------------------------------- citations
+% Author–year (APA-like) as in the sample, e.g. with biblatex:
+%   \usepackage[style=apa]{biblatex}  \addbibresource{refs.bib}
+% and \parencite / \textcite in the text.
+
+% ---------------------------------------------------------------- cover page
+% \makecover{Authors}{Module no.}{Module title}{Subtitle line}{Unit label}{Unit title}
+%           {Faculty line 1}{Faculty line 2 (bold)}{logo file with extension, or empty}
+\newlength{\cuLogoWidth}  \setlength{\cuLogoWidth}{66mm}
+\newlength{\cuLogoHeight} \setlength{\cuLogoHeight}{14mm}
+\newcommand{\makecover}[9]{%
+  \begin{titlepage}
+  \begin{tikzpicture}[remember picture, overlay, x=1mm, y=-1mm,
+      shift={(current page.north west)}]
+    \fill[cuCoverBg] (0,0) rectangle (179,214);
+    \fill[cuCover] (20,164.5) -- (89.5,164.5) -- (89.5,220) arc[start angle=0,
+      end angle=90, radius=14] -- (20,234) -- cycle;
+    \node[anchor=north west, inner sep=0pt, text width=150mm,
+          font=\fontsize{12}{14}\selectfont\bfseries] at (20,92.5) {#1};
+    \node[anchor=north west, inner sep=0pt, text width=150mm,
+          font=\fontsize{24}{28.8}\selectfont\bfseries] at (20,109) {#2\\#3\\#4};
+    \node[anchor=north west, inner sep=0pt, text width=150mm,
+          font=\fontsize{12}{18}\selectfont\bfseries] at (20,148.5) {#5\\#6};
+    \node[anchor=north west, inner sep=0pt, text width=55mm, align=left, text=white,
+          font=\fontsize{16}{20}\selectfont] at (30,172) {#7\\\textbf{#8}};
+    % Logo slot, bottom right as in the model: right edge flush with the
+    % background panel (178 mm), baseline at 281 mm, up to 66 x 14 mm.
+    % A missing file shows a dashed placeholder instead of stopping the run.
+    \if\relax\detokenize{#9}\relax\else
+      \IfFileExists{#9}{%
+        \node[anchor=south east, inner sep=0pt] at (178,281)
+          {\includegraphics[width=\cuLogoWidth,height=\cuLogoHeight,keepaspectratio]{#9}};
+      }{%
+        \node[anchor=south east, inner sep=0pt, draw=gray, dashed,
+              minimum width=\cuLogoWidth, minimum height=\cuLogoHeight,
+              font=\footnotesize\color{gray}] at (178,281)
+          {logo: \detokenize{#9} not found};
+      }%
+    \fi
+  \end{tikzpicture}
+  \end{titlepage}}
