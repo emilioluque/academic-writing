@@ -7,5 +7,8 @@ El núcleo de la cuestión es que la IA es indiferente, especialmente al valor d
 
 La deportivización y la revistaselcorazización de lo político como presentización comunicativa
 
+La teoría triárquica de la inteligencia
+
+
 
 
