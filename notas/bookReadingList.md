@@ -2,4 +2,4 @@
 - Austerlitz — W.G. Sebald · añadido:2026-12-19 fmt:papel
 - Le petit prince — Antoine de Saint-Exupéry· añadido:2026-12-19 fmt:papel
 - The Hollow — Michael Connelly · añadido:2026-12-19 fin:2026-12-19 fmt:kindle
-- Seeing what others don't — Gary Klein · añadido:2026-12-19 fmt:audi lpo
+- Seeing what others don't — Gary Klein · añadido:2026-12-19 fmt: audiolibro 
