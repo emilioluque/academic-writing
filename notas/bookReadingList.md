@@ -1,6 +1,9 @@
 
-- Principio, medio, fin — Valeria Luiselli · añadido:2026-12-20 fmt:papel prio:alta inicio:2026-12-20
+- Principio, medio, fin — Valeria Luiselli · añadido:2026-12-20 fmt:papel prio:alta inicio:2026-12-22
 - Austerlitz — W.G. Sebald · añadido:2026-12-19 fmt:papel
 - Le petit prince — Antoine de Saint-Exupéry· añadido:2026-12-19 fmt:papel
-- The Hollow — Michael Connelly · añadido:2026-12-19 fin:2026-12-19 fmt:kindle
 - Seeing what others don't — Gary Klein · añadido:2026-12-19 fmt: audiolibro 
+
+## Leídos
+- The Hollow — Michael Connelly · añadido:2026-12-19 fin:2026-12-19 fmt:kindle
+
