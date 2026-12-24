@@ -9,189 +9,6 @@ La deportivización y la revistaselcorazización de lo político como presentiza
 
 La teoría triárquica de la inteligencia
 
-
-
-
-
-
-
-
-Condor Episode Opening Quotes
-Condor Wiki
-
-
-
-
-Home
-Saved
-Progress
-History
-Utilities
-Browse Wikis
-Community Central
-Global Preferences
-Appearance
-Light
-Dark
-Wiki Preset
-New to Fandom? Unlock more settings
-Create your free account or log in to save your choices and unlock full controls.
-
-Continue with Email
-
-Advanced
-Always enable safe mode
-Disable on-wiki scripts and stylesheets.
-
-All preferences
-Condor Wiki
-
-
-Featured
-Interactive Maps
-Discuss
-Comment
-Fandom Four
-
-Wiki Menu
-
-Explore
-
-Condor
-
-Characters
-
-Cast & Crew
-
-Community
-
-Condor Wiki
-
-Explore
-Main Page
-Discuss
-All Pages
-Community
-Interactive Maps
-Recent Blog Posts
-
-Condor Wiki
-
-Condor
-
-Season 1
-Season 2
-
-Condor
-
-Season 1
-What Loneliness
-The Solution to All Problems
-A Good Patriot
-Trapped in History
-A Diamond With a Flaw
-No Such Thing
-Within a Dark Wood
-A Question of Compromise
-Death is the Harvest
-
-Condor Wiki
-
-Characters
-
-Main Characters
-
-Supporting Characters
-
-Characters
-
-Main Characters
-Joe Turner
-Marty Frost
-Bob Partridge
-Nathan Fowler
-Gabrielle Joubert
-
-Characters
-
-Supporting Characters
-Reuel Abbott
-Mae Barber
-Sharla Shepard
-Kathy Hale
-Sam Barber
-Deacon Mailer
-Boyd Farris
-Caleb Woolf
-More...
-
-Condor Wiki
-
-Cast & Crew
-
-Main Cast
-
-Supporting Cast
-
-Directors & Writers
-
-Cast & Crew
-
-Main Cast
-Max Irons
-Mira Sorvino
-William Hurt
-Brendan Fraser
-Leem Lubany
-
-Cast & Crew
-
-Supporting Cast
-Bob Balaban
-Kristen Hager
-Sharla Shepard
-Katherine Cunningham
-Kristoffer Polaha
-Angel Bonnani
-Gabriel Hogan
-Dalmar Abuzeid
-More...
-
-Cast & Crew
-
-Directors & Writers
-Andrew McCarthy
-Lawrence Trilling
-Kari Skogland
-Jason Smilovic
-Todd Katzberg
-Ken Robinson
-
-Condor Wiki
-
-Community
-Recent Blog Posts
-
-Policies
-
-Contact Admin
-
-Community
-
-Policies
-Verifiability
-Policies
-Administrators
-
-Community
-
-Contact Admin
-Man Mountain
-
-Condor Wiki
-
-
-
 Condor Episode Opening Quotes
 
 Season 1 Episode 1: "What Loneliness"
@@ -199,28 +16,14 @@ Season 1 Episode 1: "What Loneliness"
 "What loneliness is more lonely than distrust?" - George Eliot
 
 
-
-
-
-
-
 Season 1 Episode 2: "The Solution to All Problems"
 
 "Death is the solution to all problems. No man, no problem." - Joseph Stalin
 
 
-
-
-
-
 Season 1 Episode 3: "A Good Patriot"
 
 "To be a good patriot one must become the enemy of the rest of mankind." - Voltaire
-
-
-
-
-
 
 
 Season 1 Episode 4: "Trapped in History"
