@@ -14,6 +14,18 @@ El papel (¿insostenible?) de policía, la dificultad práctica (y legalmente so
 Pienso que el heurístico que se deriva de lo que dice Marián es: ¿qué es lo que en este proceso, en esta relación, no es absurdo, estúpido, vacío, fraudulento? ¿Qué no lo era, lo estaba siendo, lo venía siendo ya?¿Cómo edificar sobre eso que queda cuando descartamos lo absurdo, como por ejemplo la misión compartida?
 A esto hay que añadir la capa institucional, lo que podría llamarse el contrato social de las universidades con la sociedad, lo que creo que en inglés se denomina "social licence". ¿Hasta qué punto podemos decir que no es nuestra tarea asegurar la "calidad" de los títulos que concedemos? ¿Sería sostenible con un médico? ¿Un ingeniero? ¿Un arquitecto? ¿Un abogado? ¿Un economista? Esa "proof of learning" was taken for granted, I think.
 En realidad es más difícil reconhecer el error, aceptarlo, trabajar sobre él y explicarlo, o al menos es una dificultad distinta de la del acierto. Requiere mirarse desde fuera, intuyo.
+
+Tres cosas de las que me he convencido a mí mismo, sorprendiéndome a mí mismo en el proceso, por la intensidad de mi convicción.
+
+El cielo rojo y el simulacro
+
+La compasión por Diego
+
+La derrota de la dignidad de todos en Cuba. Los márgenes de la dignidad (cultura, educación, salud, pero flaquitos, flaquitos). 
+
+El puente y los candados (a raíz de la foto de Carlos). La irresponsabilidad de añadir tu peso de amor a otros pesados amores, hasta hundir el puente si alguien no se molestara en cortar cientos de candados.
+
+
 Condor Episode Opening Quotes
 
 Season 1 Episode 1: "What Loneliness"
