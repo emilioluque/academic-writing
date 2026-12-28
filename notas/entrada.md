@@ -17,14 +17,16 @@ En realidad es más difícil reconhecer el error, aceptarlo, trabajar sobre él 
 
 Tres cosas de las que me he convencido a mí mismo, sorprendiéndome a mí mismo en el proceso, por la intensidad de mi convicción.
 
-El cielo rojo y el simulacro
+El cielo rojo y el simulacro. La tentación de atrapar el momento, perdiéndolo en ese mismo momento, por no estar allí ya, por no atender a él plenamente, por trasladar una representación plana del presente a un futuro en el que suponemos que sí lo experimentaremos.
 
-La compasión por Diego
+La compasión por Diego. La búsqueda del flujo como momento de felicidad viable, a la que no puede acceder en su actividad principal, que es la de aprendizaje. La importancia del diseño cuidadoso para ello.
 
 La derrota de la dignidad de todos en Cuba. Los márgenes de la dignidad (cultura, educación, salud, pero flaquitos, flaquitos). 
 
-El puente y los candados (a raíz de la foto de Carlos). La irresponsabilidad de añadir tu peso de amor a otros pesados amores, hasta hundir el puente si alguien no se molestara en cortar cientos de candados.
+El puente y los candados (a raíz de la foto de Carlos). La irresponsabilidad de añadir tu peso de amor a otros pesados amores, hasta hundir el puente si alguien no se molestara en cortar cientos de candados periódicamente.
 
+El caso de Nacho: ¿cómo aconsejar qué hacer a una adolescente hoy? Quizá lo primero sería sentir y expresar compasión por su situación, tan distinta de la nuestra en varias dimensione que no tiene sentido mostrarle su futuro como una repetición de nuestro pasado. La dirección genérica que yo plantearía tiene que ver con el artículo en Stanford Daily: el gran peligro es la inseguridad de que nada de lo que pensemos o hagamos será mejor que una IA, así que cómo no solicitarle a la IA que lo haga, aspirando a conseguir como mucho una ilusión de autoría. Intuición: 
+estudiar algo en lo que la distancia, la conciencia de hacer las cosas nosotros frente a que nos lo haga una máquina sea tan abismal que nos sacuda, nos saque del simulacro, nos impulse a hacernos con ese trabajo y esa construcción y ese placer del descubrimiento paulatino y luego repentino. Mi primera imagen es, curiosamente, la teoría literaria, la crítica literaria. 
 
 Condor Episode Opening Quotes
 
