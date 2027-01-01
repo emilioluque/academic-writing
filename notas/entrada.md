@@ -133,3 +133,20 @@ Season 2 Episode 10: "Not Necessarily to Lose"
 
 "To change is not necessarily to lose one's identity; to change sometimes is to find it." - George Brown Tindall
 
+Zweckrationalität wertrationalität AI
+Ya había entidades no humanas: las empresas
+Reclamar el lugar de lo humano
+Instrumentalidad de la IA
+La (in) docilidad de la IA
+Me siento como si toda mi vida me hubiera estado preparando para esta batalla
+Tomar como caso mi asignatura: reconstrucción política, no un ponerse al servicio (pragmatismo? Dewey? Unger?)
+
+La conspiranoia COVID como matriz de la irresponsabilidad 
+
+
+La ligazón del aprendizaje: Arturo Barea y las lavanderas del Manzanares y las lavadoras como innovación genuina (pero requiere posicionamiento ético político para juzgarlo) y la batalla de Tarento y los cables de los torpedos y las aletas de madera de los torpedos de Seeing what others don't. Qué es innovar realmente? Qué cuenta como buena innovación? Sólo la introducción de nueva técnica? Relevancia de la STS. Perspectiva feminista del mundo vivido. Y esta es la bisagra con la irresponsabilidad.
+
+El principio de contradicción como clave: para poder pensar sometido a la lógica, pero también para ser capaz de sostener una cosa y la contraria (vidrio club el mundo no puede estar tan mal pero luego no atender a la consecuencia no coincidencia de la guía de Villa Casale en Luiselli)
+
+
+
