@@ -148,6 +148,9 @@ La ligazón del aprendizaje: Arturo Barea y las lavanderas del Manzanares y las 
 
 El principio de contradicción como clave: para poder pensar sometido a la lógica, pero también para ser capaz de sostener una cosa y la contraria (vidrio club el mundo no puede estar tan mal pero luego no atender a la consecuencia no coincidencia de la guía de Villa Casale en Luiselli)
 
-Cómo se ve afectada la taxonomía de Bloom por la IA? What do we mean by judgement? Phronesis?
+Cómo se ve afectada la taxonomía de Bloom por la IA? What do we mean by judgement? Phronesis?----
+
+
+
 
 
