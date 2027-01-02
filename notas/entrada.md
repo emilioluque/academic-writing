@@ -155,5 +155,5 @@ como parte del proyecto del libro de la colección de los irresponsables en part
 
 Pedro vallín sé tú mismo y que arda el mundo el narcisismo como combustible en la revolución reaccionaria en arpa preciosista pero la temática es muy interesante
 
-Lo que quisiéramos recordar del Museo de la Rioja: brete, retablos de San Millán (rayo de sol Jesús) y La Estrella, atifle, engobado, opus signinum (cal y fragmentos de cerámica), fibula anular hispánica, la arcilla fría que ha de cocer y el vidrio líquido fundido que ha de enfriarse, escultor Daniel 
+Lo que quisiéramos recordar del Museo de la Rioja: brete, retablos de San Millán (rayo de sol Jesús) y La Estrella, atifle, engobado, opus signinum (cal y fragmentos de cerámica), fibula anular hispánica, la arcilla fría que ha de cocer y el vidrio líquido fundido que ha de enfriarse, escultor Daniel González Ruiz, el tesorillo de monedas como muestra paradójica de inseguridad colectiva (devaluaciones), lo bien expuesto que está el museo, como la sección táctil o los retablos a la altura de los ojos
 
